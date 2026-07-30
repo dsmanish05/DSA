@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "d:/Dsa/stack",
-      "program": "d:/Dsa/stack/build/Debug/outDebug",
+      "cwd": "d:/Dsa/stack/operation",
+      "program": "d:/Dsa/stack/operation/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
