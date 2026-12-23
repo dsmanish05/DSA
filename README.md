@@ -37,12 +37,6 @@ using C programming.
 - [LeetCode](https://leetcode.com/)
 - [GeeksforGeeks](https://www.geeksforgeeks.org/)
 
-## Daily Progress
 
-| Day | Topic | Status |
-| --- | --- | --- |
-| 01 | Environment Setup | In Progress |
-
----
 
 Consistency over perfection.
