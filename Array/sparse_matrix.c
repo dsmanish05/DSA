@@ -1,6 +1,5 @@
 // Wap in c to create 3rd type matrix - Sparse matrix
-//exp 5 objective --implement     and perfoem operation like addition at different location and realation type from and traversal
-//5(1) wap in c create singly linked list and perform addtion traversal operation
+//phle matrix 00
 #include<stdio.h>
 #define MAX 100
 //function to read the triplet form of sparse mateix
@@ -28,8 +27,7 @@ void display(int a[MAX][3])
 //Addition of two sparse matrix
 void addSparse(int a[MAX][3],int b[MAX][3],int c[MAX][3])
 {
-    {
-        int i,j,k=1;
+        int i=1,j=1,k=1;
         if(a[0][0]!=b[0][0] || a[0][1]!=b[0][1])
         {
             printf("Addition not possible\n");
@@ -82,7 +80,6 @@ void addSparse(int a[MAX][3],int b[MAX][3],int c[MAX][3])
             k++;
         }
         c[0][2]=k-1;
-    }
 }
 int main()
 {
