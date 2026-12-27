@@ -8,5 +8,18 @@ int main() {
     {
         printf("Largert number is %d",a);
     }
+    else
+    {
+    
+    if(b>a && b>c)
+    {
+        printf("Largert number is %d",b);
+    }
+    else
+    {
+        printf("Largert number is %d",c);
+    }
+    
+    }
     return 0;
 }
