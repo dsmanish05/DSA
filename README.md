@@ -13,7 +13,7 @@ using C programming.
 
 ## Learning Roadmap
 
-- [ ] C Programming Fundamentals
+- [✔️ ] C Programming Fundamentals
 - [ ] Time and Space Complexity
 - [ ] Arrays
 - [ ] Strings
